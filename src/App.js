@@ -42,7 +42,6 @@ export default function App() {
           I design intuitive and user-friendly digital experiences by solving
           real-world problems through research and clean interfaces.
         </p>
-        <button className="btn">View My Work</button>
       </section>
 
       {/* Projects Section */}
@@ -75,20 +74,39 @@ export default function App() {
       </section>
 
       {/* About Section */}
-      <section id="about" className="about">
-        <h2>About Me</h2>
-        <p>
-          I am passionate about creating meaningful user experiences. I focus on
-          solving problems using design thinking, wireframing, and modern UI
-          principles.
-        </p>
-      </section>
+<section id="about" className="about">
+  <h2>About Me</h2>
+  <p>
+    I am a UI/UX Designer passionate about creating meaningful and intuitive
+    user experiences. I focus on solving real-world problems through design
+    thinking, wireframing, user research, and modern UI principles.
+  </p>
+
+  <h3>Education</h3>
+  <p>
+    B.Tech (Information Technology) — Government Engineering College, Aurangabad
+  </p>
+
+  <h3>GATE Scores</h3>
+  <p>
+    I have appeared for GATE 3 times, consistently improving my score each year:
+  </p>
+  <ul>
+    <li>GATE 2024 — Score: 14</li>
+    <li>GATE 2025 — Score: 26</li>
+    <li>GATE 2026 — Score: 34</li>
+  </ul>
+  <p>
+    Each attempt reflects my commitment to continuous learning and self-improvement.
+  </p>
+</section>
 
       {/* Contact Section */}
       <section id="contact" className="contact">
         <h2>Contact</h2>
-        <p>Email: your@email.com</p>
-        <button className="btn">Download Resume</button>
+        <p>Email: sakshsalunke14@gmail.com</p>
+        <p>Phone: +91 7385789517</p>
+        <a href ="https://drive.google.com/file/d/1lBDzalbv8qNnpAi9F6g_WG_RMgt9aDdn/view?usp=sharing"><button className="btn">Download Resume</button></a>
       </section>
 
       {/* Footer */}
